@@ -9,6 +9,5 @@ Déployé automatiquement sur GitHub Pages à chaque push sur `main` (`.github/w
 - `assets/css/style.css` : styles
 - `assets/js/main.js` : langue, thème, filtres des publications, fond animé
 - `assets/img/` : photo et logos de projets
-- `assets/cv-kiouche.pdf` : CV téléchargeable
 
 Pour ajouter une publication, copier un bloc `<article class="pub">` dans la section Publications.
