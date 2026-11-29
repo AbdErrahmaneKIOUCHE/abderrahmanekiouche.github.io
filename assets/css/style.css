@@ -404,3 +404,5 @@ footer .container { display: flex; justify-content: space-between; gap: 16px; fl
 .timeline .mission li::before { content: none; }
 .tl-grid { grid-template-columns: 1.5fr 1fr; }
 @media (max-width: 980px) { .tl-grid { grid-template-columns: 1fr; } }
+.pub-links a.code { display: inline-flex; align-items: center; gap: 5px; }
+.pub-links a.code svg { width: 13px; height: 13px; }
