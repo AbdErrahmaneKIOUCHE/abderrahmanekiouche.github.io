@@ -389,3 +389,17 @@ footer .container { display: flex; justify-content: space-between; gap: 16px; fl
   .stat .num { font-size: 30px; }
   .brand .name-long { display: none; }
 }
+
+/* ---------- Missions ---------- */
+.missions { display: grid; gap: 14px; margin-top: 14px; }
+.mission { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+.mission .m-date { display: block; font-size: 12px; font-weight: 600; color: var(--accent-2); font-variant-numeric: tabular-nums; }
+.mission b { display: block; font-size: 15px; margin: 2px 0 6px; }
+.mission ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+.mission li { margin: 4px 0; }
+.mission li strong { color: var(--text); font-weight: 600; }
+.mission p { margin: 0; font-size: 14px; }
+.timeline .mission li { padding: 0; }
+.timeline .mission li::before { content: none; }
+.tl-grid { grid-template-columns: 1.5fr 1fr; }
+@media (max-width: 980px) { .tl-grid { grid-template-columns: 1fr; } }
