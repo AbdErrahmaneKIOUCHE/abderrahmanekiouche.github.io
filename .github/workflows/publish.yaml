@@ -23,7 +23,7 @@ jobs:
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp -r index.html 404.html .nojekyll assets _site/
+          cp -r index.html 404.html robots.txt sitemap.xml .nojekyll assets _site/
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
